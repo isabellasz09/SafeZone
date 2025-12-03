@@ -30,6 +30,17 @@ void setup() {
   lcd.init();
   lcd.backlight();
 
+  lcd.setCursor(0, 0);
+  lcd.print("Sistema SAFEZONE");
+  delay(2000);
+  lcd.clear();
+  lcd.print("Modo Seguro");
+
+  digitalWrite(ledVerde, HIGH);
+  barreira.write(0);
+}
+
+void loop() {
   int valorLuz = analogRead(ldrPin);
   int botao = digitalRead(botaoReset);
 
